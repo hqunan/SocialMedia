@@ -1,0 +1,154 @@
+Folder PATH listing
+Volume serial number is C899-D36B
+C:.
+³   .gitattributes
+³   .gitignore
+³   folder_structure.txt
+³   SocialMedia.slnx
+³   
+ÃÄÄÄ.vs
+³   ³   slnx.sqlite
+³   ³   VSWorkspaceState.json
+³   ³   
+³   ÀÄÄÄCSharpSocialMedia-master.slnx
+³       ÃÄÄÄFileContentIndex
+³       ³       1d098a02-53c6-4c3e-9089-454962843117.vsidx
+³       ³       3624d5f7-1edb-4b3d-a1b8-e42b2f5ba7ad.vsidx
+³       ³       82f4a55f-3040-45b1-a9c8-68172c9d3418.vsidx
+³       ³       9e404ebd-d738-425f-8776-c91fbff05f77.vsidx
+³       ³       ec365e31-6697-483f-8ab7-429f5e5d19dc.vsidx
+³       ³       
+³       ÀÄÄÄv18
+³               DocumentLayout.backup.json
+³               DocumentLayout.json
+³               
+ÃÄÄÄSocialMedia
+³   ³   appsettings.json
+³   ³   Program.cs
+³   ³   SocialMedia.csproj
+³   ³   
+³   ÃÄÄÄbin
+³   ³   ÃÄÄÄDebug
+³   ³   ³   ÀÄÄÄnet10.0
+³   ³   ÀÄÄÄRelease
+³   ³       ÀÄÄÄnet10.0
+³   ÃÄÄÄControllers
+³   ³       PostsController.cs
+³   ³       
+³   ÃÄÄÄData
+³   ³       SeedData.cs
+³   ³       SocialDbContext.cs
+³   ³       
+³   ÃÄÄÄEntities
+³   ³       Comment.cs
+³   ³       Friendship.cs
+³   ³       Hashtag.cs
+³   ³       Like.cs
+³   ³       Notification.cs
+³   ³       Post.cs
+³   ³       PostReport.cs
+³   ³       Story.cs
+³   ³       User.cs
+³   ³       
+³   ÃÄÄÄMigrations
+³   ³       20260412051850_InitialCreate.cs
+³   ³       20260412051850_InitialCreate.Designer.cs
+³   ³       SocialDbContextModelSnapshot.cs
+³   ³       
+³   ÃÄÄÄobj
+³   ³   ÃÄÄÄDebug
+³   ³   ³   ÀÄÄÄnet10.0
+³   ³   ³       ³   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+³   ³   ³       ³   SocialMedia.AssemblyInfo.cs
+³   ³   ³       ³   SocialMedia.AssemblyInfoInputs.cache
+³   ³   ³       ³   SocialMedia.csproj.FileListAbsolute.txt
+³   ³   ³       ³   SocialMedia.GeneratedMSBuildEditorConfig.editorconfig
+³   ³   ³       ³   SocialMedia.GlobalUsings.g.cs
+³   ³   ³       ³   
+³   ³   ³       ÃÄÄÄref
+³   ³   ³       ÀÄÄÄrefint
+³   ³   ÀÄÄÄRelease
+³   ³       ÀÄÄÄnet10.0
+³   ³           ³   .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
+³   ³           ³   SocialMedia.AssemblyInfo.cs
+³   ³           ³   SocialMedia.AssemblyInfoInputs.cache
+³   ³           ³   SocialMedia.GeneratedMSBuildEditorConfig.editorconfig
+³   ³           ³   SocialMedia.GlobalUsings.g.cs
+³   ³           ³   
+³   ³           ÃÄÄÄref
+³   ³           ÀÄÄÄrefint
+³   ÀÄÄÄServices
+³           PostService.cs
+³           
+ÀÄÄÄsocialmedia-web
+    ³   .gitignore
+    ³   eslint.config.js
+    ³   index.html
+    ³   package-lock.json
+    ³   package.json
+    ³   postcss.config.js
+    ³   README.md
+    ³   tailwind.config.js
+    ³   tsconfig.app.json
+    ³   tsconfig.json
+    ³   tsconfig.node.json
+    ³   vite.config.ts
+    ³   
+    ÃÄÄÄpublic
+    ³       favicon.svg
+    ³       icons.svg
+    ³       
+    ÀÄÄÄsrc
+        ³   App.css
+        ³   App.tsx
+        ³   index.css
+        ³   main.tsx
+        ³   
+        ÃÄÄÄassets
+        ³       hero.png
+        ³       react.svg
+        ³       vite.svg
+        ³       
+        ÃÄÄÄcomponents
+        ³   ³   AppLayout.tsx
+        ³   ³   
+        ³   ÃÄÄÄCommon
+        ³   ³       InteractionBtn.tsx
+        ³   ³       
+        ³   ÃÄÄÄFeed
+        ³   ³       CreatePostBox.tsx
+        ³   ³       PostActionBtn.tsx
+        ³   ³       StoryBar.tsx
+        ³   ³       
+        ³   ÃÄÄÄLayout
+        ³   ³       FriendSuggestion.tsx
+        ³   ³       Navbar.tsx
+        ³   ³       NavItem.tsx
+        ³   ³       RightBar.tsx
+        ³   ³       SearchBar.tsx
+        ³   ³       Sidebar.tsx
+        ³   ³       
+        ³   ÀÄÄÄPost
+        ³           FeedList.tsx
+        ³           PostCard.tsx
+        ³           PostContent.tsx
+        ³           PostHeader.tsx
+        ³           PostInteraction.tsx
+        ³           
+        ÃÄÄÄcontexts
+        ³       AuthContext.tsx
+        ³       
+        ÃÄÄÄhooks
+        ³       usePosts.ts
+        ³       
+        ÃÄÄÄpages
+        ³       HomePage.tsx
+        ³       ProfilePage.tsx
+        ³       RegisterPage.tsx
+        ³       
+        ÃÄÄÄservices
+        ³       api.ts
+        ³       
+        ÀÄÄÄtypes
+                index.ts
+                
